@@ -49,3 +49,6 @@ coverage/
 
 # Internal documentation
 /docs/
+
+# Claude Code local config
+.claude/
