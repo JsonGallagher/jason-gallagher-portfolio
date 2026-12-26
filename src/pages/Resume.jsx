@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 
 // Match public/_redirects; this fallback also works in Vite's local preview.
-const resumeUrl = 'https://drive.google.com/file/d/1OzMmPTY45CkeD7nnabCCxP2bnQb7Juwq/view?usp=sharing'
+const resumeUrl = '/Jason_Gallagher-Resume_27.pdf'
 
 export default function Resume() {
   useEffect(() => {
